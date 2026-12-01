@@ -74,3 +74,8 @@ attach_to_pi_owner 的致命断言（反汇编）：
 ## 八、来源
 
 漏洞 CVE-2026-43499 为公开 CVE；GhostLock 为其 futex PI UAF 利用，gl12 为其 4.19 内核载荷代号；KernelSU / SukiSU Nova 归各自上游。本文为逆向研究记录，供自有设备安全研究与同机型适配参考。
+
+## 工具获取
+
+完整工具包（按机型标定的载荷与 KernelSU 模块）见：网盘链接  https://wwblp.lanzouu.com/b01jtlhl6b 密码:396u
+
